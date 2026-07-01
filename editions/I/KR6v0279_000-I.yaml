@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6v0279/i/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 陳榮等三百餘人造像記
+  edition:
+    short: i
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/I/I01/I01n0075.xml
+    old_id: I01n0075
+hash: sha256:b2ddec46bbc8e65fb72d2b78e4d9f4f8f45ac470f3e564f447c9e994431aa024

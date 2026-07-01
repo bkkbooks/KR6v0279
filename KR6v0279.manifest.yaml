@@ -1,0 +1,42 @@
+canonical_identifier: bkk:krp/KR6v0279/v1
+canonical_location: https://kanripo.org/bkk/KR6v0279/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 陳榮等三百餘人造像記
+  identifiers:
+    alt_id:
+    - I01n0075
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/I/I01/I01n0075.xml
+    old_id: I01n0075
+  edition:
+    short: bkk
+editions:
+- short: 佛拓
+  label: 佛拓
+  source_xml_id: wit.orig
+- short: I
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0279_000.yaml, hash: 'sha256:b2ddec46bbc8e65fb72d2b78e4d9f4f8f45ac470f3e564f447c9e994431aa024'}
+  - {seq: 1, filename: KR6v0279_001.yaml, hash: 'sha256:1e9429771b68093e18791b050b0265e1127034cf64c8b97aacd238ec8bd24f15'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6v0279_001.markers.yaml, hash: 'sha256:ab46a6db910eff117d690ba007e216b48d850d247fc058f7f41633d6493fd3ce'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0279_I_001-juan-start
+    span:
+    - body
+    - 0
+    - 271
+  label: 陳榮等三百餘人造像記
+  type: juan
+  level: 1
+hash: sha256:dc23eb2c11ecb3cd436992b9ef33468d6191e426e645360de08038de44a71f47
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

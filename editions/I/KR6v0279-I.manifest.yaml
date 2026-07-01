@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6v0279/I/v1
+canonical_location: https://kanripo.org/bkk/KR6v0279/I/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 陳榮等三百餘人造像記
+  identifiers:
+    krp: KR6v0279
+    cbeta: I01n0075
+    cbeta_old_id: I01n0075
+    authorityid: CA0008210
+    json_key: I0075
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/I/I01/I01n0075.xml
+    old_id: I01n0075
+  edition:
+    short: I
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0279_000-I.yaml, hash: 'sha256:b2ddec46bbc8e65fb72d2b78e4d9f4f8f45ac470f3e564f447c9e994431aa024'}
+  - {seq: 1, filename: KR6v0279_001-I.yaml, hash: 'sha256:a6f44fad13a5c3618f32fe27d0747c1cd8a3ddfe70f301e21b2fa2f3d25d4f9a'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6v0279_000-I.markers.yaml, hash: 'sha256:5d8278f98e92a7cf3755eca6243956df72009704760012aa2e505faf80815750'}
+  - {seq: 1, role: markers, filename: assets/KR6v0279_001-I.markers.yaml, hash: 'sha256:b12eb1bd5a599613927dceadacdd53626a62b3f56c5c1021dd12d2ff0199527d'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0279_I_001-juan-start
+    span:
+    - body
+    - 0
+    - 271
+  label: 陳榮等三百餘人造像記
+  type: juan
+  level: 1
+hash: sha256:084fcd4c70c97182e47e1f947810fca3ef743f184b7dbe2138249fe561bb0b5d
