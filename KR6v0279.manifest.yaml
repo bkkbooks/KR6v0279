@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6v0279_000.yaml, hash: 'sha256:b2ddec46bbc8e65fb72d2b78e4d9f4f8f45ac470f3e564f447c9e994431aa024'}
-  - {seq: 1, filename: KR6v0279_001.yaml, hash: 'sha256:1e9429771b68093e18791b050b0265e1127034cf64c8b97aacd238ec8bd24f15'}
+  - {seq: 1, filename: KR6v0279_001.yaml, hash: 'sha256:a6f44fad13a5c3618f32fe27d0747c1cd8a3ddfe70f301e21b2fa2f3d25d4f9a'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6v0279_001.markers.yaml, hash: 'sha256:ab46a6db910eff117d690ba007e216b48d850d247fc058f7f41633d6493fd3ce'}
+  - {seq: 0, role: markers, filename: assets/KR6v0279_000.markers.yaml, hash: 'sha256:9ab1a0c4a67cbc8f1ef9b3048a9e95599310a934afb01065ba3d84661551ec11'}
+  - {seq: 1, role: markers, filename: assets/KR6v0279_001.markers.yaml, hash: 'sha256:a3b760c0a84f499c90770220024f7cad490b6ed5aa519b5ccccf208e8dc5e192'}
 table_of_contents:
 - ref:
     seq: 1
@@ -36,7 +37,4 @@ table_of_contents:
   label: 陳榮等三百餘人造像記
   type: juan
   level: 1
-hash: sha256:dc23eb2c11ecb3cd436992b9ef33468d6191e426e645360de08038de44a71f47
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:ee1b30b2cae4d390e4d59bf59069820159bbb5913294407f8f4317a24dea637d
