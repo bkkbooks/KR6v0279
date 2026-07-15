@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6v0279/v1
 canonical_location: https://kanripo.org/bkk/KR6v0279/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 陳榮等三百餘人造像記
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6v0279_000.yaml, hash: 'sha256:b2ddec46bbc8e65fb72d2b78e4d9f4f8f45ac470f3e564f447c9e994431aa024'}
-  - {seq: 1, filename: KR6v0279_001.yaml, hash: 'sha256:a6f44fad13a5c3618f32fe27d0747c1cd8a3ddfe70f301e21b2fa2f3d25d4f9a'}
+  - {seq: 1, filename: KR6v0279_001.yaml, hash: 'sha256:930318b95261ebc4fb17faeb87896aa787092cb5f1fe8d4c0b71f303854dc4c5'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6v0279_000.markers.yaml, hash: 'sha256:9ab1a0c4a67cbc8f1ef9b3048a9e95599310a934afb01065ba3d84661551ec11'}
-  - {seq: 1, role: markers, filename: assets/KR6v0279_001.markers.yaml, hash: 'sha256:a3b760c0a84f499c90770220024f7cad490b6ed5aa519b5ccccf208e8dc5e192'}
+  - {seq: 1, role: markers, filename: assets/KR6v0279_001.markers.yaml, hash: 'sha256:6f4975f8d08ccff1c458d4830922ce10f91b3322d1650b70d82a428924841d04'}
 table_of_contents:
 - ref:
     seq: 1
@@ -37,4 +37,7 @@ table_of_contents:
   label: 陳榮等三百餘人造像記
   type: juan
   level: 1
-hash: sha256:ee1b30b2cae4d390e4d59bf59069820159bbb5913294407f8f4317a24dea637d
+hash: sha256:41b9c59931558ad6207fdc3167c988cd045f778d4eab8e1647b91a13ecf091f0
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

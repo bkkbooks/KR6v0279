@@ -13,6 +13,7 @@ markers:
   - {type: line-break, offset: 15, content: '', id: KR6v0279_I_001-0207b01, ed: I, 'n': 0207b01}
   - {type: xml-element, offset: 15, content: '', id: pI01p0207b0101, name: p, role: open, attrs: {'cb:type': pre, 'xml:id': pI01p0207b0101}}
   - {type: punctuation, offset: 15, content: □, id: KR6v0279_I_001-bkkpn2}
+  - {type: substitution, offset: 30, original: 廿, replacement: 草, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20144}}
   - {type: line-break, offset: 35, content: '', id: KR6v0279_I_001-0207b02, ed: I, 'n': 0207b02}
   - {type: punctuation, offset: 35, content: □, id: KR6v0279_I_001-bkkpn3}
   - {type: punctuation, offset: 35, content: □, id: KR6v0279_I_001-bkkpn4}
@@ -26,6 +27,7 @@ markers:
   - {type: variant, offset: 53, length: 1, content: 備, 佛拓: 󷤕}
   - {type: variant, offset: 55, length: 1, content: 員, 佛拓: 貟}
   - {type: punctuation, offset: 56, content: 。, id: KR6v0279_I_001-bkkpn11}
+  - {type: substitution, offset: 58, original: 无, replacement: 無, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16186}}
   - {type: variant, offset: 59, length: 1, content: 礙, 佛拓: 㝵}
   - {type: punctuation, offset: 60, content: 。, id: KR6v0279_I_001-bkkpn12}
   - {type: variant, offset: 61, length: 1, content: 能, 佛拓: 󷧁}
@@ -74,6 +76,7 @@ markers:
   - {type: punctuation, offset: 153, content: 。, id: KR6v0279_I_001-bkkpn45}
   - {type: variant, offset: 155, length: 1, content: 顏, 佛拓: 󷜶}
   - {type: punctuation, offset: 158, content: 。, id: KR6v0279_I_001-bkkpn46}
+  - {type: substitution, offset: 158, original: 彫, replacement: 雕, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17778}}
   - {type: punctuation, offset: 162, content: 。, id: KR6v0279_I_001-bkkpn47}
   - {type: line-break, offset: 165, content: '', id: KR6v0279_I_001-0207b06, ed: I, 'n': 0207b06}
   - {type: punctuation, offset: 165, content: □, id: KR6v0279_I_001-bkkpn48}
@@ -86,6 +89,7 @@ markers:
   - {type: indent, offset: 168, content: 　, id: KR6v0279_I_001-bkkind2}
   - {type: indent, offset: 168, content: 　, id: KR6v0279_I_001-bkkind3}
   - {type: punctuation, offset: 172, content: 。, id: KR6v0279_I_001-bkkpn55}
+  - {type: substitution, offset: 175, original: 跡, replacement: 迹, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16987}}
   - {type: punctuation, offset: 176, content: 。, id: KR6v0279_I_001-bkkpn56}
   - {type: punctuation, offset: 180, content: 。, id: KR6v0279_I_001-bkkpn57}
   - {type: variant, offset: 182, length: 1, content: 痛, 佛拓: 𤹯}
@@ -106,6 +110,7 @@ markers:
   - {type: punctuation, offset: 194, content: □, id: KR6v0279_I_001-bkkpn69}
   - {type: punctuation, offset: 195, content: 。, id: KR6v0279_I_001-bkkpn70}
   - {type: punctuation, offset: 199, content: 。, id: KR6v0279_I_001-bkkpn71}
+  - {type: substitution, offset: 199, original: 彫, replacement: 雕, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17778}}
   - {type: punctuation, offset: 203, content: 。, id: KR6v0279_I_001-bkkpn72}
   - {type: punctuation, offset: 207, content: 。, id: KR6v0279_I_001-bkkpn73}
   - {type: variant, offset: 208, length: 1, content: 虯, 佛拓: 虬}
@@ -230,4 +235,4 @@ markers:
   - {type: xml-element, offset: 267, content: '', id: pI01p0207c0101, name: p, role: open, attrs: {'cb:type': pre, 'xml:id': pI01p0207c0101}}
   - {type: xml-element, offset: 271, content: '', id: pI01p0207c0101_end, name: p, role: close, attrs: {'cb:type': pre, 'xml:id': pI01p0207c0101}}
   back: []
-hash: sha256:a3b760c0a84f499c90770220024f7cad490b6ed5aa519b5ccccf208e8dc5e192
+hash: sha256:6f4975f8d08ccff1c458d4830922ce10f91b3322d1650b70d82a428924841d04
